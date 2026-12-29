@@ -2,12 +2,12 @@
   "name": "RP AI Infrastructure 30 Index",
   "ticker": "RPAI30",
   "start_date": "2020-01-02",
-  "end_date": "2026-12-24",
+  "end_date": "2026-12-28",
   "start_value": 1000.0,
-  "end_value": 8821.789128,
-  "total_return": 7.8217891278,
-  "cagr": 0.3662915948,
-  "annualized_volatility": 0.32310162,
+  "end_value": 8829.190023,
+  "total_return": 7.8291900227,
+  "cagr": 0.365787301,
+  "annualized_volatility": 0.323009638,
   "max_drawdown": -0.4273219563,
-  "observations": 1755
+  "observations": 1756
 }
