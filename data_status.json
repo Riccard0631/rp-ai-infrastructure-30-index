@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "started_at_utc": "2027-01-01T02:59:36+00:00",
-  "updated_at_utc": "2027-01-01T02:59:39+00:00",
+  "started_at_utc": "2027-01-02T02:47:37+00:00",
+  "updated_at_utc": "2027-01-02T02:47:44+00:00",
   "component_count": 30,
   "index_latest_date": "2026-12-31",
   "index_latest_value": 909.007675,
@@ -9,7 +9,7 @@
   "backtest_start_date": "2020-01-02",
   "backtest_end_date": "2026-12-31",
   "backtest_latest_date": "2026-12-31",
-  "backtest_latest_value": 8610.690731,
+  "backtest_latest_value": 8609.127407,
   "backtest_observations": 1759,
   "factsheet_path": "public/documents/RPAI30-factsheet.pdf"
 }
